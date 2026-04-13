@@ -1,0 +1,11 @@
+# ==================== CLAVES API ====================
+# Obtén tu clave de Groq en: https://console.groq.com
+GROQ_API_KEY=
+
+# Obtén tu clave de Gemini en: https://aistudio.google.com/apikey
+GEMINI_API_KEY=
+
+# ==================== SERVIDOR ====================
+DEBUG=False
+HOST=0.0.0.0
+PORT=8000

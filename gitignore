@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+nebula.db
+*.db
+uploads/
+logs/
+.DS_Store
